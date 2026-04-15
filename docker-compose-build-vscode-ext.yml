@@ -1,0 +1,26 @@
+services:
+  vscode-ext-builder:
+    # Use standard Node image (Debian-based) to ensure bash and build tools are present
+    image: node:20
+    working_dir: /app
+    volumes:
+      # Mount the repository root to /app
+      - .:/app
+      # Use an anonymous volume for node_modules to isolate container dependencies
+      # from the host system. This prevents issues with cross-platform binary incompatibilities
+      # (e.g., macOS host vs Linux container) and keeps the host directory clean.
+      - /app/node_modules
+    environment:
+      - CI=1
+    # Fix CRLF line endings on the fly before execution to support Windows hosts.
+    # We use 'tr' instead of 'sed' as it handles \r removal more reliably across different shell/sed versions.
+    # Explicitly invoke with bash to avoid shebang resolution issues ("required file not found").
+    command: >
+      /bin/bash -c "
+        echo '[Builder] Preparing build script...' &&
+        cp /app/scripts/ci/build_vscode_ext.sh /tmp/build.sh &&
+        chmod +x /tmp/build.sh &&
+        echo '[Builder] Running build script...' &&
+        /bin/bash /tmp/build.sh
+      "
+

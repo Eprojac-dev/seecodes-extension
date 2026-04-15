@@ -1,0 +1,296 @@
+@import url("style.base.css");
+@import url("style.diff.layout.css");
+@import url("style.diff.hunks.css");
+
+/* Advanced section styles */
+.advanced-details {
+    margin-bottom: 15px;
+    border: 1px solid var(--vscode-panel-border);
+    border-radius: 4px;
+    background: var(--vscode-editor-background);
+}
+
+.advanced-summary {
+    padding: 8px 10px;
+    cursor: pointer;
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 600;
+    opacity: 0.9;
+    user-select: none;
+    display: flex;
+    align-items: center;
+}
+
+.advanced-summary:hover {
+    background: var(--vscode-list-hoverBackground);
+}
+
+.advanced-content {
+    padding: 10px;
+    border-top: 1px solid var(--vscode-panel-border);
+}
+
+.context-folder-list {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.context-folder-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--vscode-editorWidget-background);
+    border: 1px solid var(--vscode-panel-border);
+    border-radius: 4px;
+    padding: 6px;
+    font-size: 11px;
+}
+
+.context-folder-info {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.context-folder-name {
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.context-folder-desc {
+    opacity: 0.7;
+    font-size: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.context-folder-remove {
+    cursor: pointer;
+    opacity: 0.6;
+    padding: 2px 6px;
+    font-size: 14px;
+}
+
+.context-folder-remove:hover {
+    opacity: 1;
+    color: var(--vscode-errorForeground);
+}
+
+/* File Mode Switcher */
+.sticky-top {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--vscode-editor-background);
+    padding-bottom: 10px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid var(--vscode-panel-border);
+}
+
+.segmented-control {
+    display: flex;
+    background: var(--vscode-editorWidget-background);
+    border: 1px solid var(--vscode-panel-border);
+    border-radius: 4px;
+    padding: 2px;
+    gap: 2px;
+}
+
+.segmented-control input[type="radio"] {
+    display: none;
+}
+
+.segmented-control label {
+    flex: 1;
+    text-align: center;
+    padding: 4px 2px;
+    font-size: 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    opacity: 0.8;
+    user-select: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.segmented-control label:hover {
+    background: var(--vscode-toolbar-hoverBackground);
+    opacity: 1;
+}
+
+.segmented-control input[type="radio"]:checked + label {
+    background: var(--vscode-button-background);
+    color: var(--vscode-button-foreground);
+    opacity: 1;
+    font-weight: 600;
+}
+
+#files-tree-wrapper.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+#btn-run-files {
+    margin-top: 10px;
+    background: var(--vscode-button-background);
+    font-weight: 600;
+}
+
+/* Local History Tree Customization */
+.history-tree {
+    max-height: 280px;
+    overflow-y: auto;
+    border: 1px solid var(--vscode-panel-border);
+    border-radius: 4px;
+    background: var(--vscode-editor-background);
+    padding: 0;
+    font-size: 11px;
+}
+
+/* Graph rows layout */
+.history-row {
+    display: flex;
+    align-items: stretch;
+    min-height: 24px;
+    position: relative;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.05);
+}
+
+.history-row:hover {
+    background: var(--vscode-list-hoverBackground);
+}
+
+.history-graph-cell {
+    flex-shrink: 0;
+    position: relative;
+    /* Width is set dynamically via style based on lane count */
+}
+
+.history-graph-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.history-content-cell {
+    flex: 1;
+    min-width: 0;
+    padding: 4px 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.history-item-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.history-mini-hash {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 10px;
+    opacity: 0.7;
+    flex-shrink: 0;
+}
+
+.history-item-msg {
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: 1;
+    font-weight: 500;
+}
+
+.history-stats {
+    font-size: 9px;
+    opacity: 0.7;
+    margin-right: 4px;
+    white-space: nowrap;
+}
+
+.history-checkout-btn {
+    background: transparent;
+    border: 1px solid var(--vscode-panel-border);
+    color: var(--vscode-foreground);
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    border-radius: 3px;
+    margin: 0;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.history-checkout-btn:hover {
+    background: var(--vscode-button-background);
+    color: var(--vscode-button-foreground);
+    border-color: var(--vscode-button-background);
+}
+
+/* Detailed view inside the row */
+.history-item-details {
+    display: none;
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px solid var(--vscode-panel-border);
+}
+
+.history-row.expanded .history-item-details {
+    display: block;
+}
+
+.history-item-meta {
+    font-size: 10px;
+    opacity: 0.7;
+    margin-bottom: 6px;
+}
+
+.history-item-badges {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+}
+
+.history-branch-badge {
+    font-size: 9px;
+    padding: 1px 4px;
+    border-radius: 3px;
+    background: var(--vscode-badge-background);
+    color: var(--vscode-badge-foreground);
+    font-weight: 600;
+}
+
+.history-actions-bar {
+    display: flex;
+    gap: 6px;
+}
+
+.history-actions-bar button {
+    font-size: 10px;
+    padding: 2px 6px;
+    width: auto;
+    margin: 0;
+}
+
+/* Legacy support cleanup */
+.history-item-wrapper, .history-tree ul {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+

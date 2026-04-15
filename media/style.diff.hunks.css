@@ -1,0 +1,285 @@
+/* Hunk cards */
+.diff-hunk {
+    border: 1px solid var(--vscode-panel-border);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    background: var(--vscode-editor-background);
+}
+
+.diff-hunk.accepted {
+    border-left: 4px solid rgba(76, 175, 80, 0.55);
+}
+
+.diff-hunk.declined {
+    border-left: 4px solid rgba(244, 67, 54, 0.45);
+    opacity: 0.85;
+}
+
+.diff-hunk.preview {
+    border-left: 4px solid rgba(33, 150, 243, 0.45);
+}
+
+.diff-hunk.hunk-conflict {
+    border-color: rgba(248, 81, 73, 0.55);
+}
+
+.diff-hunk.hunk-unanchored {
+    border-color: rgba(255, 193, 7, 0.45);
+}
+
+.diff-hunk.hunk-already {
+    opacity: 0.75;
+}
+
+.diff-hunk-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 10px;
+    background: var(--vscode-editorWidget-background);
+    border-bottom: 1px solid var(--vscode-panel-border);
+}
+
+.diff-hunk-left {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.diff-hunk-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 0 0 auto;
+}
+
+.diff-hunk-title {
+    font-size: 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.diff-hunk-coords {
+    opacity: 0.95;
+}
+
+.diff-hunk-coord-old {
+    color: var(--vscode-gitDecoration-deletedResourceForeground, #f85149);
+}
+
+.diff-hunk-coord-new {
+    color: var(--vscode-gitDecoration-addedResourceForeground, #2ea043);
+}
+
+.diff-hunk-stats {
+    opacity: 0.95;
+}
+
+.diff-hunk-stat-add {
+    color: var(--vscode-gitDecoration-addedResourceForeground, #2ea043);
+}
+
+.diff-hunk-stat-del {
+    color: var(--vscode-gitDecoration-deletedResourceForeground, #f85149);
+}
+
+.diff-hunk-subtitle {
+    font-size: 10px;
+    opacity: 0.75;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.diff-hunk-badge {
+    font-size: 10px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    border: 1px solid rgba(127, 127, 127, 0.35);
+    opacity: 0.9;
+    flex: 0 0 auto;
+}
+
+.diff-hunk-badge.badge-clean {
+    border-color: rgba(76, 175, 80, 0.55);
+}
+
+.diff-hunk-badge.badge-offset {
+    border-color: rgba(33, 150, 243, 0.6);
+}
+
+.diff-hunk-badge.badge-fuzz {
+    border-color: rgba(255, 152, 0, 0.65);
+}
+
+.diff-hunk-badge.badge-already_applied {
+    border-color: rgba(158, 158, 158, 0.6);
+}
+
+.diff-hunk-badge.badge-unanchored {
+    border-color: rgba(255, 193, 7, 0.65);
+}
+
+.diff-hunk-badge.badge-conflict {
+    border-color: rgba(248, 81, 73, 0.75);
+}
+
+.diff-hunk-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.diff-hunk-actions button.hunk-toggle {
+    padding: 5px 10px;
+    font-size: 11px;
+    border-radius: 4px;
+}
+
+.diff-hunk-content {
+    margin: 0;
+    padding: 8px 10px;
+    overflow: auto;
+    font-size: 12px;
+    line-height: 1.35;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    white-space: pre;
+}
+
+.diff-line {
+    display: block;
+    white-space: pre;
+    padding: 0 8px;
+    margin: 0 -10px; /* stretch highlight to the edges of the pre padding */
+}
+
+.diff-prefix {
+    display: inline-block;
+    min-width: 9ch; /* fits "REMOVE: " */
+    opacity: 0.75;
+}
+
+.diff-text {
+    display: inline;
+}
+
+.diff-line.diff-add {
+    color: var(--vscode-editor-foreground);
+    border-left: 3px solid var(--vscode-gitDecoration-addedResourceForeground, #2ea043);
+    background: var(--vscode-diffEditor-insertedTextBackground, rgba(46, 160, 67, 0.15));
+}
+
+.diff-line.diff-del {
+    color: var(--vscode-editor-foreground);
+    border-left: 3px solid var(--vscode-gitDecoration-deletedResourceForeground, #f85149);
+    background: var(--vscode-diffEditor-removedTextBackground, rgba(248, 81, 73, 0.12));
+}
+
+.diff-line.diff-ctx {
+    border-left: 3px solid transparent;
+    opacity: 0.92;
+}
+
+.diff-line.diff-meta {
+    border-left: 3px solid transparent;
+    opacity: 0.7;
+    font-style: italic;
+    color: var(--vscode-descriptionForeground, var(--vscode-foreground));
+}
+
+/* =========================
+   Comparison UI (current -> expected)
+   ========================= */
+
+.diff-section-summary {
+    cursor: pointer;
+    user-select: none;
+    font-size: 11px;
+    opacity: 0.9;
+    padding: 6px 2px;
+    margin: 6px 0;
+}
+
+.diff-compare-wrap {
+    border: 1px solid var(--vscode-panel-border);
+    border-radius: 8px;
+    padding: 10px;
+    background: var(--vscode-editor-background);
+    margin-bottom: 10px;
+}
+
+.diff-compare-meta {
+    margin-bottom: 8px;
+    display: grid;
+    gap: 6px;
+}
+
+.diff-compare-state {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    flex-wrap: wrap;
+}
+
+.diff-compare-badge {
+    display: inline-block;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid rgba(127, 127, 127, 0.35);
+    background: var(--vscode-editorWidget-background);
+    opacity: 0.95;
+}
+
+.diff-compare-note {
+    font-size: 10px;
+    opacity: 0.8;
+}
+
+.diff-compare-stats {
+    font-size: 10px;
+    opacity: 0.75;
+}
+
+.diff-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    font-size: 10px;
+    opacity: 0.85;
+    margin-top: 2px;
+}
+
+.legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid rgba(127, 127, 127, 0.35);
+    background: var(--vscode-editorWidget-background);
+}
+
+.legend-add {
+    border-color: rgba(46, 160, 67, 0.5);
+}
+
+.legend-del {
+    border-color: rgba(248, 81, 73, 0.5);
+}
+
+.legend-ctx {
+    border-color: rgba(127, 127, 127, 0.35);
+    opacity: 0.9;
+}
+
+.legend-hdr code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 10px;
+}
+

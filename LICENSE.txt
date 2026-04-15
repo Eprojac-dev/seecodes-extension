@@ -1,0 +1,241 @@
+SeeCodes Proprietary Software License and Product Notice
+Effective date: April 4, 2026
+
+Copyright (c) 2026 eprojac and SeeCodes.
+All rights reserved.
+
+This file can be opened inside VS Code with the command:
+SeeCodes: View License
+
+BY INSTALLING, COPYING, ACCESSING, LAUNCHING, OR USING THIS SOFTWARE, YOU
+AGREE TO THIS LICENSE NOTICE. IF YOU DO NOT AGREE, DO NOT INSTALL, USE, OR
+RETAIN THE SOFTWARE.
+
+1. Scope
+
+This license applies to the SeeCodes VS Code extension, bundled webviews,
+custom editors, local history/VCS helpers, prompts, media, generated UI
+surfaces, task launch flows, Jira integration flows, and related updates,
+patches, evaluation builds, and supporting software distributed by eprojac
+under the SeeCodes name.
+
+This is a proprietary commercial/business-use license. It is not an
+open-source license, and no open-source rights are granted by this file.
+
+2. Related terms and order of precedence
+
+Unless a separate signed agreement states otherwise, use of the software is
+also subject to the product terms and policies published by SeeCodes,
+including:
+
+- https://seecodes.com/terms/
+- https://seecodes.com/privacy/
+- https://seecodes.com/security/
+- https://seecodes.com/dpa/
+- https://seecodes.com/subprocessors/
+- https://seecodes.com/cookies/
+
+If you have a signed master services agreement, order form, enterprise
+agreement, evaluation agreement, or other written commercial agreement with
+eprojac, that signed agreement controls to the extent of any conflict.
+Otherwise, this file controls over inconsistent marketing copy, screenshots,
+examples, demos, or non-contractual documentation.
+
+3. Business use only
+
+The software is offered only for business and professional use by persons
+acting on behalf of an organization or in the course of trade, business,
+craft, or profession. It is not offered to consumers. If you use the
+software on behalf of an entity, you represent and warrant that you are
+authorized to bind that entity.
+
+4. Limited license grant
+
+Subject to compliance with this file, the applicable SeeCodes terms, and
+payment of any applicable fees, eprojac grants you a limited, revocable,
+non-exclusive, non-transferable, non-sublicensable license to install and
+use the software for your internal business purposes in connection with
+supported Jira Cloud workspaces and supported IDE environments.
+
+The software is licensed, not sold. All rights not expressly granted are
+reserved by eprojac and its licensors.
+
+5. Restrictions
+
+You must not, and must not allow any third party to:
+
+- reverse engineer, decompile, disassemble, or otherwise attempt to derive
+  source code, underlying models, or non-public implementation details,
+  except to the limited extent such restriction is prohibited by applicable
+  law;
+- copy, modify, adapt, translate, republish, distribute, resell, rent,
+  lease, sublicense, timeshare, or provide the software as a service bureau
+  or hosted service;
+- remove, alter, or obscure proprietary notices, copyright notices, or
+  branding;
+- bypass, disable, probe, defeat, or interfere with security controls,
+  authentication boundaries, launch-code rules, task permits, request-key
+  rotation, rate limits, usage controls, billing controls, or access
+  restrictions;
+- use the software with unlawful, infringing, deceptive, malicious, or
+  harmful content or for unauthorized access, scraping, abuse, surveillance,
+  malware, spam, or policy circumvention;
+- use the software outside the scope of your purchased subscription, trial,
+  evaluation, or other authorized access.
+
+6. Customer data, privacy, telemetry, and security
+
+As between the parties, you retain rights in your source code, Jira data,
+prompts, attachments, and other customer-controlled content submitted to or
+processed through the software.
+
+You grant eprojac a limited right to host, process, transmit, cache, index,
+store, secure, support, analyze, and otherwise use such content solely as
+necessary to provide, maintain, secure, support, improve, and legally comply
+in connection with the software.
+
+You are responsible for obtaining all rights, permissions, notices,
+instructions, and lawful bases necessary for eprojac to process customer
+data and personal data that you choose to submit through the software.
+
+Depending on context, eprojac may act as controller or processor. Where
+applicable, the SeeCodes Data Processing Addendum applies.
+
+The software may process selected files, Jira issue content, prompts,
+generated outputs, local-history metadata, progress snapshots, activity
+windows, usage analytics, installation metrics, and related operational data
+necessary for the requested functionality.
+
+Customer-submitted source code, prompts, and Jira content are not used by
+eprojac to train public or foundational AI models.
+
+Regional routing or residency selections describe preferred deployment and
+processing configuration. They do not by themselves guarantee that every
+support, monitoring, logging, security, or subprocessor action will occur
+exclusively within a single country or region unless expressly agreed in
+writing.
+
+Task artifacts and temporary run data may be stored in short-lived service
+storage and may ordinarily be purged within approximately 48 hours after
+task completion, subject to legal, security, backup, and disaster-recovery
+requirements.
+
+The software is designed as a developer workflow tool and not as employee
+surveillance software. It is not intended to track keystrokes, mouse
+movement, screen activity, or active window time.
+
+7. Third-party services
+
+The software depends on third-party platforms and services, including but not
+limited to Atlassian Jira Cloud, Visual Studio Code, Cursor, cloud hosting,
+AI model providers, monitoring providers, and payment providers. Your use of
+those third-party services is governed by their separate terms.
+
+eprojac is not responsible for third-party services, including their
+availability, changes, security, pricing, rate limits, policy changes, API
+changes, or operational failures.
+
+8. AI outputs, progress signals, and user responsibility
+
+AI outputs, suggestions, diffs, summaries, reviews, risk flags, readiness
+scores, effort indicators, daily writeups, and similar analytics are
+probabilistic, heuristic, and informational only.
+
+They may be incomplete, inaccurate, insecure, biased, non-compliant,
+infringing, or otherwise unsuitable for your intended use. You are solely
+responsible for independently reviewing, testing, validating, and approving
+all outputs before development, merge, deployment, release, compliance,
+security, HR, payroll, managerial, or business use.
+
+You assume all risk arising from reliance on generated code, generated text,
+generated project status, or generated analytics without independent human
+review.
+
+The software is not legal, accounting, employment, medical, safety-critical,
+or regulatory advice, and must not be relied on as such.
+
+9. Fees, suspension, termination, and changes
+
+Use of the software may require an active subscription, trial, evaluation, or
+other authorized entitlement. eprojac may suspend, restrict, or terminate
+access where reasonably necessary for security, legal compliance, suspected
+abuse, non-payment, breach, infrastructure/provider restrictions, or system
+integrity.
+
+eprojac may modify the software, including features, integrations, APIs,
+models, technical requirements, and workflows. Beta, preview, experimental,
+or evaluation features may be changed or withdrawn at any time.
+
+On termination or expiration, your rights end immediately and you must stop
+using the software. Data deletion or return is governed by the applicable
+terms, retention practices, and law.
+
+10. Intellectual property
+
+eprojac retains all right, title, and interest in and to the software,
+including all software code, prompts, interfaces, workflows, documentation,
+algorithms, graphics, branding, and related intellectual property rights,
+other than your rights in your customer data.
+
+11. Warranty disclaimer
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" AND
+"AS AVAILABLE" WITHOUT WARRANTIES, REPRESENTATIONS, CONDITIONS, OR
+COMMITMENTS OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE,
+INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, NON-INFRINGEMENT, TITLE, SATISFACTORY QUALITY, QUIET
+ENJOYMENT, OR THAT THE SOFTWARE WILL BE UNINTERRUPTED, SECURE, ERROR-FREE,
+OR MEET YOUR REQUIREMENTS.
+
+12. Limitation of liability
+
+Nothing in this file excludes or limits liability for:
+
+- death or personal injury caused by negligence;
+- fraud or fraudulent misrepresentation; or
+- any liability that cannot lawfully be excluded or limited.
+
+Subject to the paragraph above, and to the maximum extent permitted by law,
+eprojac will not be liable for any indirect, incidental, special,
+consequential, exemplary, or punitive loss, or for loss of profits, revenue,
+business, contracts, goodwill, anticipated savings, data, use, reputation,
+or business interruption, arising out of or related to the software.
+
+Subject to the paragraph above, and to the maximum extent permitted by law,
+eprojac's total aggregate liability arising out of or related to the
+software, this file, and any related services will not exceed GBP 1,200.
+This is a single aggregate cap, not a per-claim cap.
+
+13. Governing law and no collective claims
+
+This file and any dispute or claim arising out of or related to it are
+governed by the laws of England and Wales, without regard to conflict of law
+principles.
+
+To the maximum extent permitted by law, disputes must be brought only in an
+individual capacity and not as part of any class action, representative
+action, collective action, group litigation, or similar proceeding. The
+courts of England and Wales have exclusive jurisdiction, except to the extent
+mandatory law provides otherwise.
+
+14. Survival, notices, and contact
+
+The sections concerning restrictions, intellectual property, privacy/data
+handling, disclaimers, limitation of liability, governing law, and any other
+provisions that by their nature should survive will survive termination or
+expiration.
+
+For legal, privacy, or licensing questions, use the contact channels
+identified on the SeeCodes website. Controller/contact details published by
+eprojac currently include:
+
+eprojac
+17 Drakes Close
+Esher, Surrey
+United Kingdom
+KT10 8PQ
+
+Jira is a trademark of Atlassian. Visual Studio Code is a trademark of
+Microsoft. Other names may be trademarks of their respective owners.
+
+All rights not expressly granted are reserved.
